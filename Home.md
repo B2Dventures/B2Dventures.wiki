@@ -1,9 +1,9 @@
 Welcome to the B2D Ventures-Documentation wiki!
 
 # Documents
-* [Development Plan]
-* [Presentation Slide (Proposal version)](https://www.canva.com/design/DAGNPwTW0WI/IwGSI4I1ZGlaDiO5rPrzUA/edit)
-* [Retrospective]
+* [[Development Plan]]
+* [Presentation Slide (Proposal version)](https://www.canva.com/design/DAGNPwTW0WI/3u1HckTa2PEzrjUf4WYhJQ/view?utm_content=DAGNPwTW0WI&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+* [[Retrospective]]
 
 
 # Iteration Plan
