@@ -1,4 +1,4 @@
-Welcome to the B2D Ventures-Documentation wiki!
+Welcome to the B2D Ventures-Documentation wiki
 
 # Documents
 * [[Development Plan]]
