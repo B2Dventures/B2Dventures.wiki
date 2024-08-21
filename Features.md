@@ -4,7 +4,7 @@
 - View Detailed Business Information
 - Contact Businesses for further deals
 
-##Business Owner Features
+## Business Owner Features
 - Create Fundraising Campaigns
 - Campaigns Declaration
 - Respond to Information Requests
