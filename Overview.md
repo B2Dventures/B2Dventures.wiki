@@ -13,6 +13,5 @@ B2D VENTURES is a premier online investment and fundraising marketplace, designe
 - Respond to Information Requests
 
 ## Other Features
-- Investor Registrations Approval
-- Business Registrations Approval
+- User Authentication
 - Search function
