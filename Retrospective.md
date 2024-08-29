@@ -1,4 +1,12 @@
 ### Iteration1
+Jirapat comments
+
+Natthadit comments
+
+Chanun comments
+
+
+
 What worked well for us?
 - The communication between the team is clear.
 - Everyone attend every meeting and working together.
