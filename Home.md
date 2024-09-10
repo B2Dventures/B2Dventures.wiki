@@ -4,7 +4,9 @@ Welcome to the B2D Ventures-Documentation wiki
 * [[Overview]]
 * [[Technologies Stack]]
 * [Presentation Slide (Proposal version)](https://www.canva.com/design/DAGNPwTW0WI/3u1HckTa2PEzrjUf4WYhJQ/view?utm_content=DAGNPwTW0WI&utm_campaign=designshare&utm_medium=link&utm_source=editor)
-* [[Retrospective]]
+
+# Retrospective
+* [[Iteration1]]
 
 
 # Iteration Plan
