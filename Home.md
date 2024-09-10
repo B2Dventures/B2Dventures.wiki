@@ -9,4 +9,5 @@ Welcome to the B2D Ventures-Documentation wiki
 
 # Iteration Plan
 * [Taskboard](https://github.com/orgs/B2Dventures/projects/1)
-* [[Iteration 1 Plan]] and [Iteration 1 Taskboard](https://github.com/orgs/B2Dventures/projects/1/views/7)
+* [Iteration 1 Taskboard](https://github.com/orgs/B2Dventures/projects/1/views/7)
+* [Iteration 2 Taskboard](https://github.com/orgs/B2Dventures/projects/1/views/8)
