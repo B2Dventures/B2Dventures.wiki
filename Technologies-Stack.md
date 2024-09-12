@@ -5,5 +5,5 @@
 | Frontend Framework                   | Next.js     |
 | Backend Framework                    | Next.js     |
 | Database                             | PostgresQL  |
-| Styling                              | TailwindCSS |
+| Styling                              | Mantine/Css |
 | Version Control & Project Management | Github/Git  |
