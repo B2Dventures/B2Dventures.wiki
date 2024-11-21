@@ -7,6 +7,8 @@ Welcome to the B2D Ventures-Documentation wiki
 * [Use case](https://docs.google.com/document/d/1TgjnTDDGdBuerWJQMNUdhnV30EUCgW1T27_HXPgdqYg/edit?usp=sharing)
 * [Domain Model and User stories](https://docs.google.com/document/d/1pUvP2ZO4Dq2raM-HeDrexk9Oj7E6a1aCp7rrOS2AOKU/edit)
 * [First Delivery](https://docs.google.com/document/d/1ccNUfIT0NyeRZakcszOdgDSpXCv3J-VDyA6ELBiRgcU/edit?usp=sharing)
+* [[Application Structure Diagram]]
+* [[Database Schema]]
 
 # Retrospective
 * [[Iteration1]]
