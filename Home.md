@@ -9,6 +9,7 @@ Welcome to the B2D Ventures-Documentation wiki
 * [First Delivery](https://docs.google.com/document/d/1ccNUfIT0NyeRZakcszOdgDSpXCv3J-VDyA6ELBiRgcU/edit?usp=sharing)
 * [[Application Structure Diagram]]
 * [[Database Schema]]
+* [[Sequence Diagram]]
 
 # Retrospective
 * [[Iteration1]]
