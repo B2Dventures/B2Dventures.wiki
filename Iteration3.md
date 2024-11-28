@@ -7,7 +7,6 @@ What did not work well for us?
 - We didn't track each other work so everyone just work whenever they want and not active.
 - We don't know the other's challenge while doing each task so we made a lot of mistakes.
 - Our page isn't working properly due to a mistake in how we implemented server/client components, causing the API to malfunction. We're fixing in Iteration 4
-- At first, We didn't split the task into small detailed task so when we working on that task it's take more time and harder that we plan.
 
 What actions can we take to improve our process going forward?
 - Since we can't find the time to work together so we decide to meet every time we have class at the University.
